@@ -4,7 +4,7 @@
 
 ## 網站內容
 
-- 五組可分類、可展開的專案：Helpbuykr、HAPPY BIRTHDAY TO ME、주한대만유학생회、CHIENNI HAM、看見家鄉。
+- 四組可分類、可展開的專案為 Helpbuykr、주한대만유학생회、CHIENNI HAM、看見家鄉。HAPPY BIRTHDAY TO ME 收錄於 CHIENNI HAM 第 03 節。
 - 專案介紹、實際角色與交付內容、圖片原尺寸檢視。
 - 首頁主視覺下方的 About：新版自介、照片、聯絡資訊、技能、學歷與經歷；Instagram 聯絡連結、原 PDF 下載。
 - 響應式版面、鍵盤可操作的導覽與原生 dialog、減少動態偏好。

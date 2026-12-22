@@ -73,89 +73,6 @@ window.portfolioProjects = [
     ]
   },
   {
-    "id": "birthday",
-    "title": "HAPPY BIRTHDAY TO ME",
-    "displayTitle": "HAPPY BIRTHDAY\nTO ME",
-    "category": "EXHIBITION & VISUAL IDENTITY · 2025",
-    "tagline": "나를 위한 생일 전시, 함께 나누는 이야기.",
-    "description": "한국 아이돌의 생일 카페 문화에서 영감을 받아 기획한 첫 번째 개인전입니다. 한국 생활 2년 동안의 작품과 개인 캐릭터를 중심으로 전시를 구성하고, SNS 홍보 콘텐츠와 이벤트 굿즈를 제작했습니다. 전시의 시각 디자인부터 현장 구성과 기록까지 하나의 생일 파티 분위기로 연결했습니다.",
-    "role": "개인전 기획 · 시각 디자인 · SNS 홍보 · 굿즈 제작",
-    "scope": "전시 메인 비주얼 · 게시물 및 스토리 · 이벤트 안내물 · 종이컵 등 굿즈 · 현장 전시",
-    "date": "2025.02.14 – 2025.02.16",
-    "preview": "assets/cover-birthday.webp",
-    "opening": {
-      "layout": "panorama",
-      "media": {
-        "src": "assets/projects/birthday-key-visual.webp",
-        "width": 2800,
-        "height": 1167,
-        "alt": "HAPPY BIRTHDAY TO ME 개인전의 파란색 메인 비주얼과 생일 캐릭터",
-        "caption": "",
-        "kind": "flat"
-      }
-    },
-    "sections": [
-      {
-        "layout": "wide",
-        "tone": "tint",
-        "eyebrow": "01 / SOCIAL CONTENTS",
-        "title": "전시를 알리는 콘텐츠",
-        "text": "게시물과 스토리로 소개한 전시 소식",
-        "media": [
-          {
-            "src": "assets/projects/birthday-social.webp",
-            "width": 2800,
-            "height": 1577,
-            "alt": "개인전 홍보를 위해 제작한 Instagram 게시물과 스토리 목업",
-            "caption": "SNS 게시물 · 스토리 콘텐츠",
-            "kind": "flat"
-          }
-        ]
-      },
-      {
-        "layout": "pair",
-        "eyebrow": "02 / PRINT & GOODS",
-        "title": "손에 남는 전시의 기억",
-        "text": "이벤트 안내물과 캐릭터 종이컵",
-        "media": [
-          {
-            "src": "assets/projects/birthday-event-cards.webp",
-            "width": 1568,
-            "height": 1353,
-            "alt": "개인전 장소와 이벤트 선물을 안내하는 파란색 카드 디자인",
-            "caption": "전시 · 이벤트 안내물",
-            "kind": "object"
-          },
-          {
-            "src": "assets/projects/birthday-cups.webp",
-            "width": 1416,
-            "height": 1224,
-            "alt": "생일 캐릭터와 전시 로고를 적용한 종이컵 두 개",
-            "caption": "캐릭터 종이컵",
-            "kind": "object"
-          }
-        ]
-      },
-      {
-        "layout": "wide",
-        "tone": "tint",
-        "eyebrow": "03 / AT THE EXHIBITION",
-        "title": "공간에서 만난 그림들",
-        "text": "HAPPY BIRTHDAY TO ME · 2025.02.14–02.16",
-        "media": [
-          {
-            "src": "assets/projects/birthday-event-photos.webp",
-            "width": 1800,
-            "height": 984,
-            "alt": "개인전의 전시 공간, 작품과 방문 현장을 담은 사진 콜라주",
-            "caption": "전시 공간과 현장 기록",
-            "kind": "object"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "id": "student",
     "title": "주한대만유학생회",
     "category": "SNS CONTENTS & EVENT PLANNING",
@@ -242,7 +159,7 @@ window.portfolioProjects = [
     "tagline": "한국의 일상을 그리다.",
     "description": "대만 유학생의 시선으로 한국의 일상과 음식 문화를 기록한 개인 SNS 일러스트 프로젝트입니다. 타깃 설정부터 콘텐츠 기획, 캐릭터를 활용한 시리즈 제작, 계정 개설까지 직접 진행했습니다.",
     "role": "개인 프로젝트 기획 · 일러스트 · 콘텐츠 제작",
-    "scope": "캐릭터 일러스트 · SNS 시리즈 콘텐츠 · Instagram 계정",
+    "scope": "캐릭터 일러스트 · SNS 시리즈 콘텐츠 · Instagram 계정 · 개인전",
     "external": {
       "url": "https://www.instagram.com/chienni_ham/",
       "label": "Instagram에서 더 보기"
@@ -309,7 +226,90 @@ window.portfolioProjects = [
           }
         ]
       }
-    ]
+    ],
+    "exhibition": {
+      "id": "birthday",
+      "title": "HAPPY BIRTHDAY TO ME",
+      "displayTitle": "HAPPY BIRTHDAY\nTO ME",
+      "category": "EXHIBITION & VISUAL IDENTITY · 2025",
+      "tagline": "나를 위한 생일 전시, 함께 나누는 이야기.",
+      "description": "한국 아이돌의 생일 카페 문화에서 영감을 받아 기획한 첫 번째 개인전입니다. 한국 생활 2년 동안의 작품과 개인 캐릭터를 중심으로 전시를 구성하고, SNS 홍보 콘텐츠와 이벤트 굿즈를 제작했습니다. 전시의 시각 디자인부터 현장 구성과 기록까지 하나의 생일 파티 분위기로 연결했습니다.",
+      "role": "개인전 기획 · 시각 디자인 · SNS 홍보 · 굿즈 제작",
+      "scope": "전시 메인 비주얼 · 게시물 및 스토리 · 이벤트 안내물 · 종이컵 등 굿즈 · 현장 전시",
+      "date": "2025.02.14 – 2025.02.16",
+      "preview": "assets/cover-birthday.webp",
+      "opening": {
+        "layout": "panorama",
+        "media": {
+          "src": "assets/projects/birthday-key-visual.webp",
+          "width": 2800,
+          "height": 1167,
+          "alt": "HAPPY BIRTHDAY TO ME 개인전의 파란색 메인 비주얼과 생일 캐릭터",
+          "caption": "",
+          "kind": "flat"
+        }
+      },
+      "sections": [
+        {
+          "layout": "wide",
+          "tone": "tint",
+          "eyebrow": "03.1 / SOCIAL CONTENTS",
+          "title": "전시를 알리는 콘텐츠",
+          "text": "게시물과 스토리로 소개한 전시 소식",
+          "media": [
+            {
+              "src": "assets/projects/birthday-social.webp",
+              "width": 2800,
+              "height": 1577,
+              "alt": "개인전 홍보를 위해 제작한 Instagram 게시물과 스토리 목업",
+              "caption": "SNS 게시물 · 스토리 콘텐츠",
+              "kind": "flat"
+            }
+          ]
+        },
+        {
+          "layout": "pair",
+          "eyebrow": "03.2 / PRINT & GOODS",
+          "title": "손에 남는 전시의 기억",
+          "text": "이벤트 안내물과 캐릭터 종이컵",
+          "media": [
+            {
+              "src": "assets/projects/birthday-event-cards.webp",
+              "width": 1568,
+              "height": 1353,
+              "alt": "개인전 장소와 이벤트 선물을 안내하는 파란색 카드 디자인",
+              "caption": "전시 · 이벤트 안내물",
+              "kind": "object"
+            },
+            {
+              "src": "assets/projects/birthday-cups.webp",
+              "width": 1416,
+              "height": 1224,
+              "alt": "생일 캐릭터와 전시 로고를 적용한 종이컵 두 개",
+              "caption": "캐릭터 종이컵",
+              "kind": "object"
+            }
+          ]
+        },
+        {
+          "layout": "wide",
+          "tone": "tint",
+          "eyebrow": "03.3 / AT THE EXHIBITION",
+          "title": "공간에서 만난 그림들",
+          "text": "HAPPY BIRTHDAY TO ME · 2025.02.14–02.16",
+          "media": [
+            {
+              "src": "assets/projects/birthday-event-photos.webp",
+              "width": 1800,
+              "height": 984,
+              "alt": "개인전의 전시 공간, 작품과 방문 현장을 담은 사진 콜라주",
+              "caption": "전시 공간과 현장 기록",
+              "kind": "object"
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "camp",

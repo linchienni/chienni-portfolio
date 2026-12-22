@@ -28,7 +28,7 @@
     });
     let count = 0;
     document.querySelectorAll('.work-card').forEach(card => {
-      const visible = category === 'all' || card.dataset.category === category;
+      const visible = category === 'all' || card.dataset.category.split(' ').includes(category);
       card.hidden = !visible;
       if (visible) count++;
     });
@@ -39,12 +39,27 @@
     const kind = media.kind || 'flat';
     return `<figure class="case-figure case-figure--${escapeHtml(kind)}${media.className ? ` ${escapeHtml(media.className)}` : ''}"><a class="case-image-link" href="${escapeHtml(media.src)}" target="_blank" rel="noopener" aria-label="${escapeHtml(media.alt)} · 원본 이미지 크게 보기"><span class="case-image-stage"><img src="${escapeHtml(media.src)}" alt="${escapeHtml(media.alt)}" width="${media.width}" height="${media.height}" loading="${eager ? 'eager' : 'lazy'}" decoding="async"></span><span class="case-expand" aria-hidden="true">크게 보기 <span>+</span></span></a>${caption && media.caption ? `<figcaption>${escapeHtml(media.caption)}</figcaption>` : ''}</figure>`;
   }
-  function renderOverview(project) {
-    return `<div class="case-overview"><p class="eyebrow">ABOUT THIS PROJECT</p><p class="case-description">${escapeHtml(project.description)}</p><dl class="case-facts"><div><dt>ROLE</dt><dd>${escapeHtml(project.role)}</dd></div><div><dt>SCOPE</dt><dd>${escapeHtml(project.scope)}</dd></div>${project.date ? `<div><dt>DATE</dt><dd>${escapeHtml(project.date)}</dd></div>` : ''}</dl>${project.external ? `<a class="case-external" href="${escapeHtml(project.external.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(project.external.label)}</a>` : ''}</div>`;
+  function renderOverview(project, label = 'ABOUT THIS PROJECT') {
+    return `<div class="case-overview"><p class="eyebrow">${label}</p><p class="case-description">${escapeHtml(project.description)}</p><dl class="case-facts"><div><dt>ROLE</dt><dd>${escapeHtml(project.role)}</dd></div><div><dt>SCOPE</dt><dd>${escapeHtml(project.scope)}</dd></div>${project.date ? `<div><dt>DATE</dt><dd>${escapeHtml(project.date)}</dd></div>` : ''}</dl>${project.external ? `<a class="case-external" href="${escapeHtml(project.external.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(project.external.label)}</a>` : ''}</div>`;
   }
-  function renderSection(section, projectId, index) {
+  function renderSection(section, projectId, index, heading = 'h3') {
     const id = `case-${projectId}-${index}`;
-    return `<section class="case-section case-section--${escapeHtml(section.layout || 'wide')} case-tone--${escapeHtml(section.tone || 'plain')}" aria-labelledby="${id}"><div class="case-section-inner"><header class="case-section-heading"><div>${section.eyebrow ? `<p class="eyebrow">${escapeHtml(section.eyebrow)}</p>` : ''}<h3 id="${id}">${escapeHtml(section.title)}</h3></div>${section.text ? `<p class="case-section-note">${escapeHtml(section.text)}</p>` : ''}</header><div class="case-media-grid">${section.media.map(media => renderMedia(media)).join('')}</div></div></section>`;
+    return `<section class="case-section case-section--${escapeHtml(section.layout || 'wide')} case-tone--${escapeHtml(section.tone || 'plain')}" aria-labelledby="${id}"><div class="case-section-inner"><header class="case-section-heading"><div>${section.eyebrow ? `<p class="eyebrow">${escapeHtml(section.eyebrow)}</p>` : ''}<${heading} id="${id}">${escapeHtml(section.title)}</${heading}></div>${section.text ? `<p class="case-section-note">${escapeHtml(section.text)}</p>` : ''}</header><div class="case-media-grid">${section.media.map(media => renderMedia(media)).join('')}</div></div></section>`;
+  }
+  function renderExhibition(ex) {
+    if (!ex) return '';
+    return `<section class="exhibition" aria-labelledby="exhibition-title">
+      <header class="case-header">
+        <p class="eyebrow">03 / ${escapeHtml(ex.category)}</p>
+        <h3 id="exhibition-title" tabindex="-1">${escapeHtml(ex.title)}</h3>
+        <p class="case-tagline">${escapeHtml(ex.tagline)}</p>
+      </header>
+      <div class="case-opening case-opening--panorama">
+        <div class="case-opening-media">${renderMedia(ex.opening.media, {caption:false})}</div>
+        ${renderOverview(ex, 'ABOUT THE EXHIBITION')}
+      </div>
+      ${ex.sections.map((section,i) => renderSection(section, ex.id, i, 'h4')).join('')}
+    </section>`;
   }
   function showProject(project) {
     const index = projects.findIndex(item => item.id === project.id);
@@ -52,7 +67,7 @@
     activeProject = project.id;
     dialog.dataset.project = project.id;
     document.getElementById('dialog-project-label').textContent = project.title;
-    content.innerHTML = `<div class="case-study case-study--${escapeHtml(project.id)}"><header class="case-header"><p class="eyebrow">${escapeHtml(project.category)}</p><h2 id="project-title">${escapeHtml(project.displayTitle || project.title).replace(/\n/g, '<br>')}</h2>${project.tagline ? `<p class="case-tagline">${escapeHtml(project.tagline)}</p>` : ''}</header><div class="case-opening case-opening--${escapeHtml(project.opening.layout)}"><div class="case-opening-media">${renderMedia(project.opening.media, {eager:true,caption:false})}</div>${renderOverview(project)}</div><div class="case-sections">${project.sections.map((section, i) => renderSection(section, project.id, i)).join('')}</div><footer class="case-footer"><div class="case-footer-top"><span>CHIENNI / SELECTED WORK</span><button type="button" class="back-to-work">작품 목록</button></div><a class="case-next" href="#project/${escapeHtml(next.id)}"><div><span class="eyebrow">NEXT PROJECT</span><strong>${escapeHtml(next.title)}</strong><span class="case-next-category">${escapeHtml(next.category)}</span></div><img src="${escapeHtml(next.preview || next.opening.media.src)}" alt="" width="240" height="150" loading="lazy"><span class="case-next-plus" aria-hidden="true">+</span></a></footer></div>`;
+    content.innerHTML = `<div class="case-study case-study--${escapeHtml(project.id)}"><header class="case-header"><p class="eyebrow">${escapeHtml(project.category)}</p><h2 id="project-title">${escapeHtml(project.displayTitle || project.title).replace(/\n/g, '<br>')}</h2>${project.tagline ? `<p class="case-tagline">${escapeHtml(project.tagline)}</p>` : ''}${project.exhibition ? `<a class="case-external exhibition-link" href="#project/birthday">개인전 보기 · ${escapeHtml(project.exhibition.title)}</a>` : ""}</header><div class="case-opening case-opening--${escapeHtml(project.opening.layout)}"><div class="case-opening-media">${renderMedia(project.opening.media, {eager:true,caption:false})}</div>${renderOverview(project)}</div><div class="case-sections">${project.sections.map((section, i) => renderSection(section, project.id, i)).join('')}</div>${renderExhibition(project.exhibition)}<footer class="case-footer"><div class="case-footer-top"><span>CHIENNI / SELECTED WORK</span><button type="button" class="back-to-work">작품 목록</button></div><a class="case-next" href="#project/${escapeHtml(next.id)}"><div><span class="eyebrow">NEXT PROJECT</span><strong>${escapeHtml(next.title)}</strong><span class="case-next-category">${escapeHtml(next.category)}</span></div><img src="${escapeHtml(next.preview || next.opening.media.src)}" alt="" width="240" height="150" loading="lazy"><span class="case-next-plus" aria-hidden="true">+</span></a></footer></div>`;
     content.querySelector('.back-to-work').addEventListener('click', closeProject);
     if (!dialog.open) dialog.showModal();
     dialog.scrollTop = 0;
@@ -79,9 +94,19 @@
   }
   function route() {
     const match = location.hash.match(/^#project\/([a-z-]+)$/);
-    const project = match && projects.find(item => item.id === match[1]);
+    const project = match && projects.find(item => item.id === match[1] || item.exhibition?.id === match[1]);
     if (project) {
       if (activeProject !== project.id) showProject(project);
+      if (project.exhibition?.id === match[1]) {
+        const section = content.querySelector('.exhibition');
+        const align = () => {
+          if (!section.isConnected || !dialog.open || location.hash !== "#project/birthday") return;
+          dialog.scrollTop += section.getBoundingClientRect().top - dialog.getBoundingClientRect().top - dialog.querySelector('.dialog-toolbar').offsetHeight;
+        };
+        align();
+        document.fonts.ready.then(align);
+        section.querySelector('h3').focus({preventScroll:true});
+      } else dialog.scrollTop = 0;
     } else resetDialog();
   }
   document.querySelector('.close-project').addEventListener('click', closeProject);

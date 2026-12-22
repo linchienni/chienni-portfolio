@@ -111,12 +111,12 @@
 .case-section-inner{margin-inline:var(--case-gutter)}
 .case-section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:32px}
 .case-section-heading .eyebrow{font-size:12px;letter-spacing:.1em;color:var(--case-accent);margin-bottom:13px}
-.case-section-heading h3{font-size:clamp(25px,2.6vw,34px);line-height:1.35;letter-spacing:-.04em;word-break:keep-all}
+.case-section-heading :is(h3,h4){font-size:clamp(25px,2.6vw,34px);line-height:1.35;letter-spacing:-.04em;word-break:keep-all}
 .case-section-note{max-width:320px;font-size:14px;line-height:1.8;word-break:keep-all;color:#626878}
 .case-media-grid{display:grid;gap:32px}
 .case-section--feature .case-section-inner{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:70px;align-items:center}
 .case-section--feature .case-section-heading{display:block;margin:0}
-.case-section--feature .case-section-heading h3{font-size:36px;max-width:280px;line-height:1.4}
+.case-section--feature .case-section-heading :is(h3,h4){font-size:36px;max-width:280px;line-height:1.4}
 .case-section--feature .case-section-note{margin-top:23px;max-width:230px}
 .case-section--feature .case-figure{max-width:610px}
 .case-section--pair .case-media-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:42px;align-items:start}
@@ -159,7 +159,7 @@
  .case-description{font-size:16px;line-height:1.85}
  .case-opening--panorama .case-overview{gap:14px 40px}
  .case-section--feature .case-section-inner{gap:40px}
- .case-section--feature .case-section-heading h3{font-size:30px}
+ .case-section--feature .case-section-heading :is(h3,h4){font-size:30px}
  .case-section--account .case-section-inner{grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr);gap:28px}
  .case-section--account .case-media-grid{gap:20px}
  .case-next{grid-template-columns:minmax(0,1fr) 170px 40px;gap:24px}
@@ -215,7 +215,7 @@
  .case-section{padding:42px 0}
  .case-section-heading,.case-section--account .case-section-heading{display:block;margin-bottom:25px}
  .case-section-heading .eyebrow{font-size:11px;margin-bottom:12px}
- .case-section-heading h3,.case-section--feature .case-section-heading h3{font-size:27px;line-height:1.4;max-width:none}
+ .case-section-heading :is(h3,h4),.case-section--feature .case-section-heading :is(h3,h4){font-size:27px;line-height:1.4;max-width:none}
  .case-section-note,.case-section--feature .case-section-note{margin-top:14px;max-width:none;font-size:15px;line-height:1.8}
  .case-figure figcaption{font-size:13px;line-height:1.7;padding-top:13px}
  .case-section--feature .case-section-inner{display:block}
@@ -244,3 +244,11 @@
  .case-next-plus{width:36px;height:36px;font-size:25px}
 }
 @media(hover:none){.case-expand{opacity:1;transform:none}}
+
+.exhibition{border-top:1px solid var(--line)}
+.exhibition .case-header h3{font:inherit;font-family:var(--display);font-weight:700;font-size:clamp(27px,3.8vw,48px);letter-spacing:-.035em;line-height:1.1;text-wrap:balance;margin:0}
+.exhibition .case-tagline{margin-top:14px}
+.exhibition .case-section-heading h4{font-size:clamp(21px,2.2vw,28px);margin:0}
+.exhibition-link{font-weight:700}
+@media(max-width:600px){.exhibition .case-header>.eyebrow{font-size:10px;letter-spacing:.045em}}
+.exhibition #exhibition-title:focus{outline:none}

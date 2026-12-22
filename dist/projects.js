@@ -1,0 +1,379 @@
+window.portfolioProjects = [
+  {
+    "id": "helpbuy",
+    "title": "Helpbuykr",
+    "category": "MARKETING DESIGN",
+    "tagline": "브랜드의 매력을 다양한 접점으로 연결합니다.",
+    "description": "대만의 뷰티 이커머스 브랜드 Helpbuykr에서 웹사이트와 Shopee 플랫폼을 위한 시각 콘텐츠를 제작했습니다. 상세페이지와 배너부터 오프라인 매장 디스플레이, 프로모션 홍보물과 굿즈까지 다양한 매체의 디자인을 담당했습니다.",
+    "role": "마케팅 디자이너",
+    "scope": "상세페이지 · 배너 · SNS 콘텐츠 · 매장 디스플레이 · 인쇄 홍보물 · 굿즈",
+    "preview": "assets/cover-helpbuy.webp",
+    "opening": {
+      "layout": "split",
+      "media": {
+        "src": "assets/projects/helpbuy-collage.webp",
+        "width": 2468,
+        "height": 2136,
+        "alt": "Helpbuykr 뷰티 제품과 브랜드 비주얼을 모은 디자인 콜라주",
+        "caption": "",
+        "kind": "object"
+      }
+    },
+    "sections": [
+      {
+        "layout": "feature",
+        "tone": "tint",
+        "eyebrow": "01 / BRAND VISUAL",
+        "title": "브랜드를 만나는 첫 장면",
+        "text": "매장과 제품 이미지를 활용한 브랜드 비주얼",
+        "media": [
+          {
+            "src": "assets/projects/helpbuy-store.webp",
+            "width": 2268,
+            "height": 2268,
+            "alt": "Helpbuykr 매장과 뷰티 제품을 함께 보여주는 브랜드 홍보 이미지",
+            "caption": "매장 · 제품 비주얼",
+            "kind": "flat"
+          }
+        ]
+      },
+      {
+        "layout": "wide",
+        "eyebrow": "02 / E-COMMERCE",
+        "title": "프로모션을 한눈에",
+        "text": "웹사이트와 Shopee를 위한 상세페이지와 배너 디자인",
+        "media": [
+          {
+            "src": "assets/projects/helpbuy-detail-mockup.webp",
+            "width": 2800,
+            "height": 1728,
+            "alt": "Helpbuykr 기획전과 뷰티 제품 프로모션 배너 디자인 목업",
+            "caption": "상세페이지 · 프로모션 배너",
+            "kind": "flat"
+          }
+        ]
+      },
+      {
+        "layout": "wide",
+        "tone": "tint",
+        "eyebrow": "03 / ONLINE TO OFFLINE",
+        "title": "화면에서 인쇄물까지",
+        "text": "SNS 콘텐츠와 매장 프로모션 안내물",
+        "media": [
+          {
+            "src": "assets/projects/helpbuy-promotion.webp",
+            "width": 1775,
+            "height": 830,
+            "alt": "Helpbuykr SNS 프로모션 콘텐츠와 매장 인쇄 안내물을 함께 배치한 목업",
+            "caption": "SNS 콘텐츠 · 인쇄 홍보물",
+            "kind": "flat"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "birthday",
+    "title": "HAPPY BIRTHDAY TO ME",
+    "displayTitle": "HAPPY BIRTHDAY\nTO ME",
+    "category": "EXHIBITION & VISUAL IDENTITY · 2025",
+    "tagline": "나를 위한 생일 전시, 함께 나누는 이야기.",
+    "description": "한국 아이돌의 생일 카페 문화에서 영감을 받아 기획한 첫 번째 개인전입니다. 한국 생활 2년 동안의 작품과 개인 캐릭터를 중심으로 전시를 구성하고, SNS 홍보 콘텐츠와 이벤트 굿즈를 제작했습니다. 전시의 시각 디자인부터 현장 구성과 기록까지 하나의 생일 파티 분위기로 연결했습니다.",
+    "role": "개인전 기획 · 시각 디자인 · SNS 홍보 · 굿즈 제작",
+    "scope": "전시 메인 비주얼 · 게시물 및 스토리 · 이벤트 안내물 · 종이컵 등 굿즈 · 현장 전시",
+    "date": "2025.02.14 – 2025.02.16",
+    "preview": "assets/cover-birthday.webp",
+    "opening": {
+      "layout": "panorama",
+      "media": {
+        "src": "assets/projects/birthday-key-visual.webp",
+        "width": 2800,
+        "height": 1167,
+        "alt": "HAPPY BIRTHDAY TO ME 개인전의 파란색 메인 비주얼과 생일 캐릭터",
+        "caption": "",
+        "kind": "flat"
+      }
+    },
+    "sections": [
+      {
+        "layout": "wide",
+        "tone": "tint",
+        "eyebrow": "01 / SOCIAL CONTENTS",
+        "title": "전시를 알리는 콘텐츠",
+        "text": "게시물과 스토리로 소개한 전시 소식",
+        "media": [
+          {
+            "src": "assets/projects/birthday-social.webp",
+            "width": 2800,
+            "height": 1577,
+            "alt": "개인전 홍보를 위해 제작한 Instagram 게시물과 스토리 목업",
+            "caption": "SNS 게시물 · 스토리 콘텐츠",
+            "kind": "flat"
+          }
+        ]
+      },
+      {
+        "layout": "pair",
+        "eyebrow": "02 / PRINT & GOODS",
+        "title": "손에 남는 전시의 기억",
+        "text": "이벤트 안내물과 캐릭터 종이컵",
+        "media": [
+          {
+            "src": "assets/projects/birthday-event-cards.webp",
+            "width": 1568,
+            "height": 1353,
+            "alt": "개인전 장소와 이벤트 선물을 안내하는 파란색 카드 디자인",
+            "caption": "전시 · 이벤트 안내물",
+            "kind": "object"
+          },
+          {
+            "src": "assets/projects/birthday-cups.webp",
+            "width": 1416,
+            "height": 1224,
+            "alt": "생일 캐릭터와 전시 로고를 적용한 종이컵 두 개",
+            "caption": "캐릭터 종이컵",
+            "kind": "object"
+          }
+        ]
+      },
+      {
+        "layout": "wide",
+        "tone": "tint",
+        "eyebrow": "03 / AT THE EXHIBITION",
+        "title": "공간에서 만난 그림들",
+        "text": "HAPPY BIRTHDAY TO ME · 2025.02.14–02.16",
+        "media": [
+          {
+            "src": "assets/projects/birthday-event-photos.webp",
+            "width": 1800,
+            "height": 984,
+            "alt": "개인전의 전시 공간, 작품과 방문 현장을 담은 사진 콜라주",
+            "caption": "전시 공간과 현장 기록",
+            "kind": "object"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "student",
+    "title": "주한대만유학생회",
+    "category": "SNS CONTENTS & EVENT PLANNING",
+    "tagline": "유학생의 일상에 가까운 콘텐츠.",
+    "description": "주한대만유학생회 33·34대 부회장으로 활동하며 행사 기획, SNS 계정 운영, 홍보 콘텐츠 제작을 담당했습니다. 중간고사 응원 이벤트와 학생회 정기 모임 등 유학생들의 참여와 교류를 위한 콘텐츠를 디자인했습니다.",
+    "role": "33·34대 부회장 · 행사 기획 · SNS 운영 및 콘텐츠 디자인",
+    "scope": "행사 홍보 게시물 · 이벤트 콘텐츠 · SNS 계정 운영",
+    "preview": "assets/cover-student.webp",
+    "opening": {
+      "layout": "social",
+      "media": {
+        "src": "assets/projects/student-instagram.webp",
+        "width": 952,
+        "height": 1864,
+        "alt": "주한대만유학생회 Instagram 계정 화면",
+        "caption": "",
+        "kind": "screen"
+      }
+    },
+    "sections": [
+      {
+        "layout": "campaign",
+        "tone": "tint",
+        "eyebrow": "01 / CAMPUS CAMPAIGN",
+        "title": "중간고사 응원 콘텐츠",
+        "text": "이벤트 게시물·스토리와 응원 메시지",
+        "media": [
+          {
+            "src": "assets/projects/student-midterm-post.webp",
+            "width": 560,
+            "height": 560,
+            "alt": "중간고사 ALL PASS 추첨 이벤트 Instagram 게시물",
+            "caption": "중간고사 응원 이벤트",
+            "kind": "flat"
+          },
+          {
+            "src": "assets/projects/student-cheer-post.webp",
+            "width": 560,
+            "height": 560,
+            "alt": "시험 공부를 하는 학생을 그린 ALL PASS 응원 게시물",
+            "caption": "시험 기간 응원 메시지",
+            "kind": "flat"
+          },
+          {
+            "src": "assets/projects/student-midterm-story.webp",
+            "width": 652,
+            "height": 1159,
+            "alt": "중간고사 이벤트 경품과 완료 소식을 안내하는 세로형 스토리",
+            "caption": "이벤트 안내 · 스토리",
+            "kind": "flat"
+          }
+        ]
+      },
+      {
+        "layout": "meeting",
+        "eyebrow": "02 / COMMUNITY",
+        "title": "정기 모임 안내와 기록",
+        "text": "2024년 1학기 정기 모임 홍보 콘텐츠",
+        "media": [
+          {
+            "src": "assets/projects/student-meeting-poster.webp",
+            "width": 562,
+            "height": 562,
+            "alt": "2024년 1학기 주한대만유학생회 정기 모임 안내 디자인",
+            "caption": "정기 모임 안내",
+            "kind": "flat"
+          },
+          {
+            "src": "assets/projects/student-meeting-photo.webp",
+            "width": 560,
+            "height": 560,
+            "alt": "학생회 정기 모임 단체 사진을 활용한 현장 기록 게시물",
+            "caption": "모임 현장 기록",
+            "kind": "flat"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "illustration",
+    "title": "CHIENNI HAM",
+    "category": "ILLUSTRATION & PERSONAL PROJECT",
+    "tagline": "한국의 일상을 그리다.",
+    "description": "대만 유학생의 시선으로 한국의 일상과 음식 문화를 기록한 개인 SNS 일러스트 프로젝트입니다. 타깃 설정부터 콘텐츠 기획, 캐릭터를 활용한 시리즈 제작, 계정 개설까지 직접 진행했습니다.",
+    "role": "개인 프로젝트 기획 · 일러스트 · 콘텐츠 제작",
+    "scope": "캐릭터 일러스트 · SNS 시리즈 콘텐츠 · Instagram 계정",
+    "external": {
+      "url": "https://www.instagram.com/chienni_ham/",
+      "label": "Instagram에서 더 보기"
+    },
+    "preview": "assets/cover-illustration.webp",
+    "opening": {
+      "layout": "split",
+      "media": {
+        "src": "assets/projects/illustration-hamster.webp",
+        "width": 685,
+        "height": 685,
+        "alt": "파란 배경 위의 흰색 CHIENNI HAM 캐릭터 일러스트",
+        "caption": "",
+        "kind": "flat"
+      }
+    },
+    "sections": [
+      {
+        "layout": "art-pair",
+        "tone": "tint",
+        "eyebrow": "01 / EVERYDAY STORIES",
+        "title": "캐릭터로 이어지는 이야기",
+        "text": "대만 유학생의 시선으로 본 한국의 일상과 음식 문화",
+        "media": [
+          {
+            "src": "assets/projects/illustration-money.webp",
+            "width": 824,
+            "height": 747,
+            "alt": "한국 지폐와 함께 그려진 CHIENNI HAM 캐릭터 일러스트",
+            "caption": "일상의 발견을 담은 캐릭터",
+            "kind": "object"
+          },
+          {
+            "src": "assets/projects/illustration-tteokbokki.webp",
+            "width": 685,
+            "height": 685,
+            "alt": "CHIENNI HAM 캐릭터와 떡볶이를 그린 음식 일러스트",
+            "caption": "한국 음식 문화를 담은 일러스트",
+            "kind": "flat"
+          }
+        ]
+      },
+      {
+        "layout": "account",
+        "eyebrow": "02 / ON INSTAGRAM",
+        "title": "Instagram에서 이어지는 기록",
+        "text": "@chienni_ham",
+        "media": [
+          {
+            "src": "assets/projects/illustration-instagram.webp",
+            "width": 784,
+            "height": 1576,
+            "alt": "CHIENNI HAM의 개인 Instagram 계정과 일러스트 게시물",
+            "caption": "개인 SNS 일러스트 계정",
+            "kind": "screen"
+          },
+          {
+            "src": "assets/projects/illustration-mascot.webp",
+            "width": 424,
+            "height": 368,
+            "alt": "생일 모자와 파티 나팔을 가진 CHIENNI HAM 캐릭터",
+            "caption": "CHIENNI HAM",
+            "kind": "object"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "camp",
+    "title": "看見家鄉",
+    "category": "GRAPHIC DESIGN & COLLABORATION · 2023",
+    "tagline": "고향의 이야기를 담은 놀이공원.",
+    "description": "초등학생과 중학생을 대상으로 한 캠프 프로그램의 메인 비주얼과 홍보물 디자인을 담당한 협업 프로젝트입니다. ‘놀이공원’을 주제로 밝고 동화적인 이미지를 구성해, 학생들이 자신의 고향 이야기를 즐겁게 표현할 수 있도록 기획했습니다.",
+    "role": "메인 비주얼 및 홍보물 디자인",
+    "scope": "행사 포스터 · 프로그램 안내 리플렛 · 참여 증서 디자인",
+    "date": "2023",
+    "preview": "assets/cover-camp.webp",
+    "opening": {
+      "layout": "poster",
+      "media": {
+        "src": "assets/projects/camp-poster.webp",
+        "width": 1608,
+        "height": 2173,
+        "alt": "2023 看見家鄉 캠프의 놀이공원 테마 행사 포스터",
+        "caption": "",
+        "kind": "poster"
+      }
+    },
+    "sections": [
+      {
+        "layout": "wide",
+        "tone": "tint",
+        "eyebrow": "01 / KEY VISUAL",
+        "title": "고향의 이야기를 담은 놀이공원",
+        "text": "캠프 프로그램을 위한 메인 비주얼",
+        "media": [
+          {
+            "src": "assets/projects/camp-key-visual.webp",
+            "width": 2800,
+            "height": 1437,
+            "alt": "기차와 풍선, 놀이기구로 구성한 파스텔 색상의 캠프 메인 비주얼",
+            "caption": "놀이공원 테마 메인 비주얼",
+            "kind": "flat"
+          }
+        ]
+      },
+      {
+        "layout": "pair",
+        "eyebrow": "02 / PRINT APPLICATIONS",
+        "title": "프로그램을 안내하는 그래픽",
+        "text": "안내부터 참여 기록까지 이어지는 인쇄물",
+        "media": [
+          {
+            "src": "assets/projects/camp-leaflet.webp",
+            "width": 1288,
+            "height": 960,
+            "alt": "캠프 프로그램 일정과 장소를 안내하는 접지 리플렛",
+            "caption": "프로그램 안내 리플렛",
+            "kind": "object"
+          },
+          {
+            "src": "assets/projects/camp-certificates.webp",
+            "width": 912,
+            "height": 632,
+            "alt": "캠프 메인 비주얼을 적용한 프로그램 참여 증서",
+            "caption": "프로그램 참여 증서",
+            "kind": "object"
+          }
+        ]
+      }
+    ]
+  }
+];

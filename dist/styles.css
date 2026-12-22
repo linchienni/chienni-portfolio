@@ -252,3 +252,8 @@
 .exhibition-link{font-weight:700}
 @media(max-width:600px){.exhibition .case-header>.eyebrow{font-size:10px;letter-spacing:.045em}}
 .exhibition #exhibition-title:focus{outline:none}
+
+.work-image-illustration{background:#1355e1;display:grid;place-items:center}
+.work-image-illustration img{width:75%;height:auto;aspect-ratio:1;clip-path:inset(3%)}
+.case-next[href="#project/illustration"] img{object-fit:contain;background:#1355e1}
+@media(max-width:420px){.filters{gap:6px}.filter{padding:8px 10px;font-size:13px}}

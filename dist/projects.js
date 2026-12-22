@@ -164,7 +164,7 @@ window.portfolioProjects = [
       "url": "https://www.instagram.com/chienni_ham/",
       "label": "Instagram에서 더 보기"
     },
-    "preview": "assets/cover-illustration.webp",
+    "preview": "assets/projects/illustration-hamster.webp",
     "opening": {
       "layout": "split",
       "media": {

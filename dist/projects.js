@@ -320,7 +320,7 @@ window.portfolioProjects = [
     "role": "메인 비주얼 및 홍보물 디자인",
     "scope": "행사 포스터 · 프로그램 안내 리플렛 · 참여 증서 디자인",
     "date": "2023",
-    "preview": "assets/cover-camp.webp",
+    "preview": "assets/cover-camp.png",
     "opening": {
       "layout": "poster",
       "media": {

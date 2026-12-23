@@ -7,7 +7,7 @@ window.portfolioProjects = [
     "description": "대만의 뷰티 이커머스 브랜드 Helpbuykr에서 웹사이트와 Shopee 플랫폼을 위한 시각 콘텐츠를 제작했습니다. 상세페이지와 배너부터 오프라인 매장 디스플레이, 프로모션 홍보물과 굿즈까지 다양한 매체의 디자인을 담당했습니다.",
     "role": "마케팅 디자이너",
     "scope": "상세페이지 · 배너 · SNS 콘텐츠 · 매장 디스플레이 · 인쇄 홍보물 · 굿즈",
-    "preview": "assets/cover-helpbuy.webp",
+    "preview": "assets/projects/portfolio-08.png",
     "opening": {
       "layout": "split",
       "media": {
@@ -44,9 +44,9 @@ window.portfolioProjects = [
         "text": "웹사이트와 Shopee를 위한 상세페이지와 배너 디자인",
         "media": [
           {
-            "src": "assets/projects/helpbuy-detail-mockup.webp",
-            "width": 2800,
-            "height": 1728,
+            "src": "assets/projects/portfolio-09.png",
+            "width": 1920,
+            "height": 1080,
             "alt": "Helpbuykr 기획전과 뷰티 제품 프로모션 배너 디자인 목업",
             "caption": "상세페이지 · 프로모션 배너",
             "kind": "flat"
@@ -61,9 +61,9 @@ window.portfolioProjects = [
         "text": "SNS 콘텐츠와 매장 프로모션 안내물",
         "media": [
           {
-            "src": "assets/projects/helpbuy-promotion.webp",
-            "width": 1775,
-            "height": 830,
+            "src": "assets/projects/portfolio-10.png",
+            "width": 1920,
+            "height": 1080,
             "alt": "Helpbuykr SNS 프로모션 콘텐츠와 매장 인쇄 안내물을 함께 배치한 목업",
             "caption": "SNS 콘텐츠 · 인쇄 홍보물",
             "kind": "flat"
@@ -80,7 +80,7 @@ window.portfolioProjects = [
     "description": "주한대만유학생회 33·34대 부회장으로 활동하며 행사 기획, SNS 계정 운영, 홍보 콘텐츠 제작을 담당했습니다. 중간고사 응원 이벤트와 학생회 정기 모임 등 유학생들의 참여와 교류를 위한 콘텐츠를 디자인했습니다.",
     "role": "33·34대 부회장 · 행사 기획 · SNS 운영 및 콘텐츠 디자인",
     "scope": "행사 홍보 게시물 · 이벤트 콘텐츠 · SNS 계정 운영",
-    "preview": "assets/cover-student.webp",
+    "preview": "assets/projects/portfolio-11.png",
     "opening": {
       "layout": "social",
       "media": {
@@ -237,13 +237,13 @@ window.portfolioProjects = [
       "role": "개인전 기획 · 시각 디자인 · SNS 홍보 · 굿즈 제작",
       "scope": "전시 메인 비주얼 · 게시물 및 스토리 · 이벤트 안내물 · 종이컵 등 굿즈 · 현장 전시",
       "date": "2025.02.14 – 2025.02.16",
-      "preview": "assets/cover-birthday.webp",
+      "preview": "assets/projects/portfolio-13.png",
       "opening": {
         "layout": "panorama",
         "media": {
-          "src": "assets/projects/birthday-key-visual.webp",
-          "width": 2800,
-          "height": 1167,
+          "src": "assets/projects/portfolio-13.png",
+          "width": 1920,
+          "height": 1080,
           "alt": "HAPPY BIRTHDAY TO ME 개인전의 파란색 메인 비주얼과 생일 캐릭터",
           "caption": "",
           "kind": "flat"
@@ -258,9 +258,9 @@ window.portfolioProjects = [
           "text": "게시물과 스토리로 소개한 전시 소식",
           "media": [
             {
-              "src": "assets/projects/birthday-social.webp",
-              "width": 2800,
-              "height": 1577,
+              "src": "assets/projects/portfolio-14.png",
+              "width": 1920,
+              "height": 1080,
               "alt": "개인전 홍보를 위해 제작한 Instagram 게시물과 스토리 목업",
               "caption": "SNS 게시물 · 스토리 콘텐츠",
               "kind": "flat"
@@ -268,26 +268,18 @@ window.portfolioProjects = [
           ]
         },
         {
-          "layout": "pair",
+          "layout": "wide",
           "eyebrow": "03.2 / PRINT & GOODS",
           "title": "손에 남는 전시의 기억",
           "text": "이벤트 안내물과 캐릭터 종이컵",
           "media": [
             {
-              "src": "assets/projects/birthday-event-cards.webp",
-              "width": 1568,
-              "height": 1353,
-              "alt": "개인전 장소와 이벤트 선물을 안내하는 파란색 카드 디자인",
-              "caption": "전시 · 이벤트 안내물",
-              "kind": "object"
-            },
-            {
-              "src": "assets/projects/birthday-cups.webp",
-              "width": 1416,
-              "height": 1224,
-              "alt": "생일 캐릭터와 전시 로고를 적용한 종이컵 두 개",
-              "caption": "캐릭터 종이컵",
-              "kind": "object"
+              "alt": "개인전 이벤트 안내 카드와 캐릭터 종이컵 디자인",
+              "caption": "이벤트 안내물 · 캐릭터 종이컵",
+              "src": "assets/projects/portfolio-15.png",
+              "width": 1920,
+              "height": 1080,
+              "kind": "flat"
             }
           ]
         },
@@ -299,12 +291,12 @@ window.portfolioProjects = [
           "text": "HAPPY BIRTHDAY TO ME · 2025.02.14–02.16",
           "media": [
             {
-              "src": "assets/projects/birthday-event-photos.webp",
-              "width": 1800,
-              "height": 984,
+              "src": "assets/projects/portfolio-16.png",
+              "width": 1920,
+              "height": 1080,
               "alt": "개인전의 전시 공간, 작품과 방문 현장을 담은 사진 콜라주",
               "caption": "전시 공간과 현장 기록",
-              "kind": "object"
+              "kind": "flat"
             }
           ]
         }

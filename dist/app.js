@@ -44,7 +44,11 @@
   }
   function renderSection(section, projectId, index, heading = 'h3') {
     const id = `case-${projectId}-${index}`;
-    return `<section class="case-section case-section--${escapeHtml(section.layout || 'wide')} case-tone--${escapeHtml(section.tone || 'plain')}" aria-labelledby="${id}"><div class="case-section-inner"><header class="case-section-heading"><div>${section.eyebrow ? `<p class="eyebrow">${escapeHtml(section.eyebrow)}</p>` : ''}<${heading} id="${id}">${escapeHtml(section.title)}</${heading}></div>${section.text ? `<p class="case-section-note">${escapeHtml(section.text)}</p>` : ''}</header><div class="case-media-grid">${section.media.map(media => renderMedia(media)).join('')}</div></div></section>`;
+    const figures = section.media.map(media => renderMedia(media));
+    const gallery = section.layout === "xerf"
+      ? figures[0] + '<div class="xerf-formats">' + figures.slice(1).join("") + "</div>"
+      : figures.join("");
+    return `<section class="case-section case-section--${escapeHtml(section.layout || 'wide')} case-tone--${escapeHtml(section.tone || 'plain')}" aria-labelledby="${id}"><div class="case-section-inner"><header class="case-section-heading"><div>${section.eyebrow ? `<p class="eyebrow">${escapeHtml(section.eyebrow)}</p>` : ''}<${heading} id="${id}">${escapeHtml(section.title)}</${heading}></div>${section.text ? `<p class="case-section-note">${escapeHtml(section.text)}</p>` : ''}</header><div class="case-media-grid">${gallery}</div></div></section>`;
   }
   function renderExhibition(ex) {
     if (!ex) return '';
@@ -64,32 +68,13 @@
   function renderStandardCase(project) {
     return `<div class="case-opening case-opening--${escapeHtml(project.opening.layout)}"><div class="case-opening-media">${renderMedia(project.opening.media, {eager:true,caption:false})}</div>${renderOverview(project)}</div><div class="case-sections">${project.sections.map((section, i) => renderSection(section, project.id, i)).join('')}</div>${renderExhibition(project.exhibition)}`;
   }
-  function renderLongPages(project) {
-    return `<div class="detail-intro">${renderOverview(project)}</div>
-      <div class="detail-viewer">
-        <div class="detail-choices" role="group" aria-label="상세페이지 선택">
-          ${project.pages.map((page,i)=>`<button type="button" aria-pressed="${i===0}">${escapeHtml(page.label)}</button>`).join('')}
-        </div>
-        <div class="detail-display" aria-live="polite">${renderMedia(project.pages[0],{eager:true})}</div>
-      </div>`;
-  }
   function showProject(project) {
     const index = projects.findIndex(item => item.id === project.id);
     const next = projects[(index + 1) % projects.length];
     activeProject = project.id;
     dialog.dataset.project = project.id;
     document.getElementById('dialog-project-label').textContent = project.title;
-    content.innerHTML = `<div class="case-study case-study--${escapeHtml(project.id)}"><header class="case-header"><p class="eyebrow">${escapeHtml(project.category)}</p><h2 id="project-title">${escapeHtml(project.displayTitle || project.title).replace(/\n/g, '<br>')}</h2>${project.tagline ? `<p class="case-tagline">${escapeHtml(project.tagline)}</p>` : ''}${project.exhibition ? `<a class="case-external exhibition-link" href="#project/birthday">개인전 보기 · ${escapeHtml(project.exhibition.title)}</a>` : ""}</header>${project.pages ? renderLongPages(project) : renderStandardCase(project)}<footer class="case-footer"><div class="case-footer-top"><span>CHIENNI / SELECTED WORK</span><button type="button" class="back-to-work">작품 목록</button></div><a class="case-next" href="#project/${escapeHtml(next.id)}"><div><span class="eyebrow">NEXT PROJECT</span><strong>${escapeHtml(next.title)}</strong><span class="case-next-category">${escapeHtml(next.category)}</span></div><img src="${escapeHtml(next.preview || next.opening.media.src)}" alt="" width="240" height="150" loading="lazy"><span class="case-next-plus" aria-hidden="true">+</span></a></footer></div>`;
-    if (project.pages) {
-      const viewer = content.querySelector('.detail-viewer');
-      const buttons = [...viewer.querySelectorAll('button')];
-      const display = viewer.querySelector('.detail-display');
-      buttons.forEach((button, i) => button.addEventListener('click', () => {
-        buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-        display.innerHTML = renderMedia(project.pages[i], {eager:true});
-        viewer.scrollIntoView({block:'start',behavior:'instant'});
-      }));
-    }
+    content.innerHTML = `<div class="case-study case-study--${escapeHtml(project.id)}"><header class="case-header"><p class="eyebrow">${escapeHtml(project.category)}</p><h2 id="project-title">${escapeHtml(project.displayTitle || project.title).replace(/\n/g, '<br>')}</h2>${project.tagline ? `<p class="case-tagline">${escapeHtml(project.tagline)}</p>` : ''}${project.exhibition ? `<a class="case-external exhibition-link" href="#project/birthday">개인전 보기 · ${escapeHtml(project.exhibition.title)}</a>` : ""}</header>${renderStandardCase(project)}<footer class="case-footer"><div class="case-footer-top"><span>CHIENNI / SELECTED WORK</span><button type="button" class="back-to-work">작품 목록</button></div><a class="case-next" href="#project/${escapeHtml(next.id)}"><div><span class="eyebrow">NEXT PROJECT</span><strong>${escapeHtml(next.title)}</strong><span class="case-next-category">${escapeHtml(next.category)}</span></div><img src="${escapeHtml(next.preview || next.opening.media.src)}" alt="" width="240" height="150" loading="lazy"><span class="case-next-plus" aria-hidden="true">+</span></a></footer></div>`;
     content.querySelector('.back-to-work').addEventListener('click', closeProject);
     if (!dialog.open) dialog.showModal();
     dialog.scrollTop = 0;

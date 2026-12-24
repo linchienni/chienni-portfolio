@@ -177,31 +177,74 @@ window.portfolioProjects = [
     "title": "상세페이지 제작",
     "category": "WEB DESIGN",
     "tagline": "뷰티블라썸의원 시술 안내와 공간 소개",
-    "description": "모바일에서 한 화면씩 읽을 수 있도록 정보를 나누고, 시술 설명에는 아이콘과 도표를 활용했습니다. 의원 소개 페이지는 공간 사진에서 오시는 길과 진료 시간으로 이어지도록 구성했습니다.",
-    "role": "상세페이지 디자인",
-    "scope": "시술 안내 2종 · 의원 소개 1종",
-    "preview": "assets/detail-jaw.png",
-    "pages": [
+    "description": "모바일에서 시술 정보와 의원 소개를 쉽게 읽을 수 있도록 사진과 도표를 배치했습니다. 세르프 캠페인은 상세페이지의 색상과 이미지를 유지하면서 정사각형과 가로형 배너에 맞춰 문구의 위치를 조정했습니다.",
+    "role": "상세페이지 및 배너 디자인",
+    "scope": "시술 안내 3종 · 의원 소개 · 프로모션 배너 2종",
+    "preview": "assets/detail-overview.png",
+    "opening": {
+      "layout": "panorama",
+      "media": {
+        "src": "assets/detail-overview.png",
+        "width": 1672,
+        "height": 941,
+        "alt": "뷰티블라썸의원 모바일 상세페이지와 스마트폰 목업"
+      }
+    },
+    "sections": [
       {
-        "src": "assets/detail-jaw.png",
-        "width": 1080,
-        "height": 6000,
-        "label": "사각턱 보톡스",
-        "alt": "사각턱 보톡스 시술 안내 상세페이지"
+        "layout": "xerf",
+        "eyebrow": "01 / XERF",
+        "title": "세르프 상세페이지와 배너",
+        "text": "한 가지 비주얼을 세 가지 화면 비율로 구성했습니다.",
+        "media": [
+          {
+            "src": "assets/xerf-page.png",
+            "width": 1080,
+            "height": 6000,
+            "alt": "세르프 모바일 상세페이지"
+          },
+          {
+            "src": "assets/xerf-main.png",
+            "width": 1080,
+            "height": 1080,
+            "alt": "세르프 정사각형 메인 이미지"
+          },
+          {
+            "src": "assets/xerf-banner.png",
+            "width": 1080,
+            "height": 470,
+            "alt": "세르프 가로형 카드 이미지"
+          }
+        ]
       },
       {
-        "src": "assets/detail-dca.png",
-        "width": 1080,
-        "height": 7500,
-        "label": "DCA 주사",
-        "alt": "DCA 주사 설명과 일러스트를 담은 상세페이지"
-      },
-      {
-        "src": "assets/detail-clinic.png",
-        "width": 1080,
-        "height": 5000,
-        "label": "의원 소개",
-        "alt": "뷰티블라썸의원 공간과 진료 안내 상세페이지"
+        "layout": "longpages",
+        "tone": "tint",
+        "eyebrow": "02 / MOBILE PAGES",
+        "title": "시술 안내와 의원 소개",
+        "media": [
+          {
+            "src": "assets/detail-jaw.png",
+            "width": 1080,
+            "height": 6000,
+            "alt": "사각턱 보톡스 시술 안내 상세페이지",
+            "caption": "사각턱 보톡스"
+          },
+          {
+            "src": "assets/detail-clinic.png",
+            "width": 1080,
+            "height": 5000,
+            "alt": "뷰티블라썸의원 공간과 진료 안내 상세페이지",
+            "caption": "의원 소개"
+          },
+          {
+            "src": "assets/detail-dca.png",
+            "width": 1080,
+            "height": 7500,
+            "alt": "DCA 주사 설명과 일러스트를 담은 상세페이지",
+            "caption": "DCA 주사"
+          }
+        ]
       }
     ]
   },

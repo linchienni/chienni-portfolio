@@ -173,6 +173,39 @@ window.portfolioProjects = [
     ]
   },
   {
+    "id": "detail",
+    "title": "상세페이지 제작",
+    "category": "WEB DESIGN",
+    "tagline": "뷰티블라썸의원 시술 안내와 공간 소개",
+    "description": "모바일에서 한 화면씩 읽을 수 있도록 정보를 나누고, 시술 설명에는 아이콘과 도표를 활용했습니다. 의원 소개 페이지는 공간 사진에서 오시는 길과 진료 시간으로 이어지도록 구성했습니다.",
+    "role": "상세페이지 디자인",
+    "scope": "시술 안내 2종 · 의원 소개 1종",
+    "preview": "assets/detail-jaw.png",
+    "pages": [
+      {
+        "src": "assets/detail-jaw.png",
+        "width": 1080,
+        "height": 6000,
+        "label": "사각턱 보톡스",
+        "alt": "사각턱 보톡스 시술 안내 상세페이지"
+      },
+      {
+        "src": "assets/detail-dca.png",
+        "width": 1080,
+        "height": 7500,
+        "label": "DCA 주사",
+        "alt": "DCA 주사 설명과 일러스트를 담은 상세페이지"
+      },
+      {
+        "src": "assets/detail-clinic.png",
+        "width": 1080,
+        "height": 5000,
+        "label": "의원 소개",
+        "alt": "뷰티블라썸의원 공간과 진료 안내 상세페이지"
+      }
+    ]
+  },
+  {
     "id": "helpbuy",
     "title": "Helpbuykr",
     "category": "MARKETING DESIGN",

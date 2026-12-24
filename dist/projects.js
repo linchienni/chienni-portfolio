@@ -1,5 +1,113 @@
 window.portfolioProjects = [
   {
+    "id": "line",
+    "title": "LINE 메시지 제작",
+    "category": "SNS MARKETING",
+    "tagline": "뷰티블라썸의원 대만 고객을 위한 LINE 프로모션",
+    "description": "LINE 채팅창에서 여러 혜택을 옆으로 넘겨 볼 수 있도록 카드형 메시지를 제작했습니다. 관리 주제마다 색을 달리하고, 가격과 자세히 보기 버튼은 같은 위치에 배치했습니다.",
+    "role": "메시지 카드 디자인",
+    "scope": "대만 고객용 번체 중국어 카드 · 시즌 프로모션 배너",
+    "preview": "assets/line-5.jpg",
+    "opening": {
+      "layout": "social",
+      "media": {
+        "src": "assets/line-chat.png",
+        "width": 1206,
+        "height": 2622,
+        "kind": "screen",
+        "alt": "뷰티블라썸의원 공식 LINE 채팅창에 발송된 카드형 메시지"
+      }
+    },
+    "sections": [
+      {
+        "layout": "line-cards",
+        "tone": "tint",
+        "eyebrow": "01 / LINE CARDS",
+        "title": "색으로 구분한 세 가지 관리 주제",
+        "text": "얼굴 라인 · 눈가 · 모공",
+        "media": [
+          {
+            "src": "assets/line-5.jpg",
+            "width": 1100,
+            "height": 1000,
+            "alt": "하늘색 얼굴 라인 관리 카드",
+            "kind": "flat"
+          },
+          {
+            "src": "assets/line-3.jpg",
+            "width": 1100,
+            "height": 1000,
+            "alt": "분홍색 눈가 관리 카드",
+            "kind": "flat"
+          },
+          {
+            "src": "assets/line-7.jpg",
+            "width": 1100,
+            "height": 1000,
+            "alt": "연두색 모공 관리 카드",
+            "kind": "flat"
+          }
+        ]
+      },
+      {
+        "layout": "line-cards",
+        "eyebrow": "02 / WINTER CAMPAIGN",
+        "title": "겨울 시즌 프로모션",
+        "text": "연말 이벤트와 겨울 관리 혜택을 담은 한국어 배너",
+        "media": [
+          {
+            "src": "assets/line-winter.jpg",
+            "width": 1100,
+            "height": 6000,
+            "alt": "연말 보톡스 배너",
+            "kind": "flat",
+            "className": "line-panel panel-0"
+          },
+          {
+            "src": "assets/line-winter.jpg",
+            "width": 1100,
+            "height": 6000,
+            "alt": "연말 리프팅 배너",
+            "kind": "flat",
+            "className": "line-panel panel-1"
+          },
+          {
+            "src": "assets/line-winter.jpg",
+            "width": 1100,
+            "height": 6000,
+            "alt": "인모드 배너",
+            "kind": "flat",
+            "className": "line-panel panel-2"
+          },
+          {
+            "src": "assets/line-winter.jpg",
+            "width": 1100,
+            "height": 6000,
+            "alt": "바디 슬리밍 배너",
+            "kind": "flat",
+            "className": "line-panel panel-3"
+          },
+          {
+            "src": "assets/line-winter.jpg",
+            "width": 1100,
+            "height": 6000,
+            "alt": "색소 레이저 배너",
+            "kind": "flat",
+            "className": "line-panel panel-4"
+          },
+          {
+            "src": "assets/line-winter.jpg",
+            "width": 1100,
+            "height": 6000,
+            "alt": "피부 관리 배너",
+            "kind": "flat",
+            "className": "line-panel panel-5"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "helpbuy",
     "title": "Helpbuykr",
     "category": "MARKETING DESIGN",

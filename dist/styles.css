@@ -276,3 +276,14 @@
 .case-study--line .case-section--line-cards .case-expand{display:none}
 .case-section--line-cards .case-image-link:hover{outline:2px solid var(--blue);outline-offset:3px;border-radius:12px}
 @media(max-width:740px){.case-section--line-cards .case-media-grid{grid-template-columns:1fr;gap:20px;max-width:420px;margin:auto}}
+
+.sns-cover{display:flex;align-items:center;justify-content:center;gap:2.5%;background:linear-gradient(135deg,#ffded6,#f5b9b1)}
+.sns-cover img{width:26%;height:auto;flex:none;border-radius:3%;box-shadow:0 8px 18px #80372f30}
+.sns-cover img:first-child{transform:rotate(-5deg)}
+.sns-cover img:nth-child(2){width:31%;z-index:1}
+.sns-cover img:last-child{transform:rotate(5deg)}
+.case-study--sns{--case-tint:#fff2ed}
+.case-study--sns .case-opening-media{padding:7%;background:#f9d7cf}
+.case-study--sns .case-image-stage img{box-shadow:0 8px 24px #57363012}
+.case-study--sns .case-expand{position:static;opacity:1;transform:none;width:fit-content;margin:14px auto 0;box-shadow:none}
+.case-study--sns .case-section--pair .case-figure:nth-child(2){margin-top:0}

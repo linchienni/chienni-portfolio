@@ -108,6 +108,71 @@ window.portfolioProjects = [
     ]
   },
   {
+    "id": "sns",
+    "title": "SNS 카드뉴스",
+    "category": "SNS MARKETING",
+    "tagline": "뷰티블라썸의원 대만 인스타그램 고객 후기 시리즈",
+    "description": "대만 인스타그램 채널을 위해 고객 후기를 번체 중국어 카드뉴스로 제작했습니다. 별점과 사진으로 방문 경험을 소개하고, 마지막 장에는 지도와 LINE 예약 정보를 한눈에 볼 수 있게 담았습니다.",
+    "role": "카드뉴스 구성 및 디자인",
+    "scope": "인스타그램 피드 · 5장 슬라이드",
+    "preview": "assets/sns-review-1.jpg",
+    "opening": {
+      "layout": "split",
+      "media": {
+        "src": "assets/sns-review-1.jpg",
+        "alt": "공간 사진과 별점을 담은 고객 후기 모음 표지",
+        "width": 1080,
+        "height": 1350,
+        "kind": "flat"
+      }
+    },
+    "sections": [
+      {
+        "layout": "pair",
+        "tone": "tint",
+        "eyebrow": "01 / CUSTOMER REVIEWS",
+        "title": "사진과 별점으로 읽는 방문 후기",
+        "media": [
+          {
+            "src": "assets/sns-review-2.jpg",
+            "alt": "방문 사진과 고객 후기 두 건",
+            "width": 1080,
+            "height": 1350,
+            "kind": "flat"
+          },
+          {
+            "src": "assets/sns-review-3.jpg",
+            "alt": "별점과 짧은 후기를 모은 카드",
+            "width": 1080,
+            "height": 1350,
+            "kind": "flat"
+          }
+        ]
+      },
+      {
+        "layout": "pair",
+        "eyebrow": "02 / PHOTO REVIEW & LOCATION",
+        "title": "이달의 사진 후기와 방문 안내",
+        "media": [
+          {
+            "src": "assets/sns-review-4.jpg",
+            "alt": "이달의 사진 후기와 전후 비교",
+            "width": 1080,
+            "height": 1350,
+            "kind": "flat"
+          },
+          {
+            "src": "assets/sns-review-5.jpg",
+            "alt": "위치 지도와 LINE 예약 안내",
+            "width": 1080,
+            "height": 1350,
+            "kind": "flat"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "helpbuy",
     "title": "Helpbuykr",
     "category": "MARKETING DESIGN",
